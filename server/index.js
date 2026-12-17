@@ -211,7 +211,7 @@ function resolveUrl(location, baseUrl) {
 
 // OAuth2 Authentication endpoint (updated for mobile app flow with PKCE)
 app.post('/api/auth/login', async (req, res) => {
-  const { email, password, captchaCode, captchaState } = req.body;
+  const { email, password, captchaCode, captchaState } = req.body ?? {};
 
   if (!email || !password) {
     return res.status(400).json({ error: 'Email and password required' });
@@ -592,7 +592,7 @@ app.post('/api/auth/login', async (req, res) => {
 
 // Refresh token endpoint
 app.post('/api/auth/refresh', async (req, res) => {
-  const { sessionId } = req.body;
+  const { sessionId } = req.body ?? {};
   const session = tokenStore.get(sessionId);
 
   if (!session?.refreshToken) {
@@ -1001,7 +1001,7 @@ app.get('/api/vehicles/:vin/pictures', requireAuth, async (req, res) => {
 
 // Logout endpoint
 app.post('/api/auth/logout', (req, res) => {
-  const { sessionId } = req.body;
+  const { sessionId } = req.body ?? {};
   const session = tokenStore.get(sessionId);
   if (session) {
     console.log(`[Auth] Logging out ${session.email}`);

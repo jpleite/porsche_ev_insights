@@ -227,7 +227,7 @@ This way you can build up a complete history beyond the 12-month limit. Merging 
 | Technology | Purpose |
 |------------|---------|
 | [React 19](https://react.dev/) | UI framework |
-| [Vite 7](https://vite.dev/) | Build tool & dev server |
+| [Vite 8](https://vite.dev/) | Build tool & dev server |
 | [Tailwind CSS 4](https://tailwindcss.com/) | Styling |
 | [Recharts](https://recharts.org/) | Charts & visualizations |
 

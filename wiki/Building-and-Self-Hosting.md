@@ -6,14 +6,14 @@ This guide explains how to run Porsche EV Insights locally or deploy your own in
 
 Before you begin, ensure you have:
 
-- **Node.js** - Version 18 or later recommended
+- **Node.js** - Version 24 LTS recommended (22.22.2 or later also works)
 - **npm** - Comes with Node.js
 - **Git** - For cloning the repository
 
 ### Verifying Prerequisites
 
 ```bash
-node --version    # Should show v18.x.x or later
+node --version    # Should show v24.15.0 or later (or v22.22.2+)
 npm --version     # Should show 9.x.x or later
 git --version     # Should show git version 2.x.x
 ```
@@ -37,7 +37,7 @@ npm install
 
 This installs:
 - React 19 - UI framework
-- Vite 7 - Build tool and dev server
+- Vite 8 - Build tool and dev server
 - Tailwind CSS 4 - Styling
 - Recharts 3 - Charts and visualizations
 - JSZip - File export handling
